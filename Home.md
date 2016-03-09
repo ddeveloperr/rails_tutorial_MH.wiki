@@ -6,7 +6,6 @@
 +We added a controller action and modified the root route to create a “hello, world” application.
 +We protected against data loss while enabling collaboration by placing our application source code under version control with Git and pushing the resulting code to a private repository at Bitbucket.
 +We deployed our application to a production environment using Heroku.
--------------------------------------------------------------------------------------------------------------------------
 
 ###2. What we learned in chapter 2
 
