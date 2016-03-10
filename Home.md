@@ -109,3 +109,32 @@
 + Account activations and password resets use a generated token to create a unique URL for activating users or resetting passwords, respectively.
 + Both mailer tests and integration tests are useful for verifying the behavior of the User mailer.
 + We can send email in production using SendGrid.
+
+11. What we learned in this chapter
+-----------------------------------
++ Microposts, like Users, are modeled as a resource backed by an Active Record model.
++ Rails supports multiple-key indices.
++ We can model a user having many microposts using the has_many and belongs_to methods in the User and Micropost models, respectively.
++ The has_many/belongs_to combination gives rise to methods that work through the association.
++ The code user.microposts.build(...) returns a new Micropost object automatically associated with the given user.
++ Rails supports default ordering via default_scope.
++ Scopes take anonymous functions as arguments.
++ The dependent: :destroy option causes objects to be destroyed at the same time as associated objects.
++ Pagination and object counts can both be performed through associations, leading to automatically efficient code.
++ Fixtures support the creation of associations.
++ It is possible to pass variables to Rails partials.
++ The where method can be used to perform Active Record selections.
++ We can enforce secure operations by always creating and destroying dependent objects through their association.
++ We can upload and resize images using CarrierWave.
+
+12. What we learned in this chapter
+-----------------------------------
+
++ Rails’ has_many :through allows the modeling of complicated data relationships.
++ The has_many method takes several optional arguments, including the object class name and the foreign key.
++ Using has_many and has_many :through with properly chosen class names and foreign keys, we can model both active (following) and passive (being followed) relationships.
++ Rails routing supports nested routes.
++ The where method is a flexible and powerful way to create database queries.
++ Rails supports issuing lower-level SQL queries if needed.
++ By putting together everything we’ve learned in this book, we’ve successfully implemented user following with a status feed of microposts from followed users.
+
