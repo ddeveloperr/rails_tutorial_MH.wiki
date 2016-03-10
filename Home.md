@@ -40,3 +40,29 @@
 + Sass and the asset pipeline allow us to eliminate duplication in our CSS while packaging up the results efficiently for  production.
 + Rails allows us to define custom routing rules, thereby providing named routes.
 + Integration tests effectively simulate a browser clicking from page to page.
+
+6.What we learned in this chapter
+---------------------------------
+
++ Migrations allow us to modify our application’s data model.
++ Active Record comes with a large number of methods for creating and manipulating data models.
++ Active Record validations allow us to place constraints on the data in our models.
++ Common validations include presence, length, and format.
++ Regular expressions are cryptic but powerful.
++ Defining a database index improves lookup efficiency while allowing enforcement of uniqueness at the database level.
++ We can add a secure password to a model using the built-in has_secure_password method.
+
+7. What we learned in this chapter
+----------------------------------
+
++ Rails displays useful debug information via the debug method.
++ Sass mixins allow a group of CSS rules to be bundled and reused in multiple places.
++ Rails comes with three standard environments: development, test, and production.
++ We can interact with users as a resource through a standard set of REST URLs.
++ Gravatars provide a convenient way of displaying images to represent users.
++ The form_for helper is used to make forms for interacting with Active Record objects.
++ Signup failure renders the new user page and displays error messages automatically determined by Active Record.
++ Rails provides the flash as a standard way to display temporary messages.
++ Signup success creates a user in the database and redirects to the user show page, and displays a welcome message.
++ We can use integration tests to verify form submission behavior and catch regressions.
++ We can configure our production application to use SSL for secure communications and Puma for high performance.
