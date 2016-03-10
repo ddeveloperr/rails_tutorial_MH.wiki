@@ -1,4 +1,4 @@
-1. What we learned in chapter 1
+1. What we learned in this chapter
 ----------------------------------
 
 + Ruby on Rails is a web development framework written in the Ruby programming language.
@@ -8,7 +8,7 @@
 + We protected against data loss while enabling collaboration by placing our application source code under version control with Git and pushing the resulting code to a private repository at Bitbucket.
 + We deployed our application to a production environment using Heroku.
 
-2. What we learned in chapter 2
+2. What we learned in this chapter
 ----------------------------------
 
 + Scaffolding automatically creates code to model data and interact with it through the web.
