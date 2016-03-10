@@ -98,3 +98,14 @@
 + A boolean attribute admin on users automatically gives a user.admin? boolean method.
 + Admins can delete users through the web by clicking on delete links that issue DELETE requests to the Users controller destroy action.
 + We can create a large number of test users using embedded Ruby inside fixtures.
+
+10. What we learned in this chapter
+-------------------------------------
++ Like sessions, account activations can be modeled as a resource despite not being Active Record objects.
++ Rails can generate Active Mailer actions and views to send email.
++ Action Mailer supports both plain-text and HTML mail.
++ As with ordinary actions and views, instance variables defined in mailer actions are available in mailer views.
++ Like sessions and account activations, password resets can be modeled as a resource despite not being Active Record objects.
++ Account activations and password resets use a generated token to create a unique URL for activating users or resetting passwords, respectively.
++ Both mailer tests and integration tests are useful for verifying the behavior of the User mailer.
++ We can send email in production using SendGrid.
