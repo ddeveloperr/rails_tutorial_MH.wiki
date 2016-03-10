@@ -1,4 +1,5 @@
-###1. What we learned in chapter 1
+1. What we learned in chapter 1
+----------------------------------
 
 + Ruby on Rails is a web development framework written in the Ruby programming language.
 + Installing Rails, generating an application, and editing the resulting files is easy using a pre-configured cloud environment.
@@ -7,7 +8,8 @@
 + We protected against data loss while enabling collaboration by placing our application source code under version control with Git and pushing the resulting code to a private repository at Bitbucket.
 + We deployed our application to a production environment using Heroku.
 
-###2. What we learned in chapter 2
+2. What we learned in chapter 2
+----------------------------------
 
 + Scaffolding automatically creates code to model data and interact with it through the web.
 + Scaffolding is good for getting started quickly but is bad for understanding.
@@ -27,3 +29,14 @@
 + Automated testing allows us to write test suites that drive the development of new features, allow for confident refactoring, and catch regressions.
 + Test-driven development uses a “Red, Green, Refactor” cycle.
 + Rails layouts allow the use of a common template for pages in our application, thereby eliminating duplication.
+
+5. What we learned in this chapter
+----------------------------------
+
++ Using HTML5, we can define a site layout with logo, header, footer, and main body content.
++ Rails partials are used to place markup in a separate file for convenience.
++ CSS allows us to style the site layout based on CSS classes and ids.
++ The Bootstrap framework makes it easy to make a nicely designed site quickly.
++ Sass and the asset pipeline allow us to eliminate duplication in our CSS while packaging up the results efficiently for  production.
++ Rails allows us to define custom routing rules, thereby providing named routes.
++ Integration tests effectively simulate a browser clicking from page to page.
